@@ -10,5 +10,4 @@ dist/
 src-tauri/target/
 src-tauri/gen/schemas/
 
-# 图标设计源文件，用 tauri icon 重新生成 src-tauri/icons/
-app-icon.png
+# 图标设计源文件 app-icon.png 要进仓库（tauri icon 的输入），别加回这里

@@ -148,6 +148,7 @@ design-workbench/
 │   ├── src/openai.rs           # prompt rewriting + image edits
 │   ├── src/config.rs           # config read/write
 │   └── icons/                  # app icons
+├── app-icon.png                # icon source, 1024×1024, input to tauri icon
 ├── docs/
 │   ├── preview.png             # UI screenshot
 │   └── design.md               # architecture and command contracts

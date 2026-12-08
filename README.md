@@ -148,6 +148,7 @@ design-workbench/
 │   ├── src/openai.rs           # 提示词改写 + 图像重绘
 │   ├── src/config.rs           # 配置读写
 │   └── icons/                  # 应用图标
+├── app-icon.png                # 图标设计源文件，1024×1024，tauri icon 从这里生成
 ├── docs/
 │   ├── preview.png             # 界面截图
 │   └── design.md               # 架构与接口契约
