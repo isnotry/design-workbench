@@ -1,0 +1,14 @@
+# 系统 / 编辑器
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# 依赖与构建产物，不进仓库
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/schemas/
+
+# 图标设计源文件，用 tauri icon 重新生成 src-tauri/icons/
+app-icon.png
